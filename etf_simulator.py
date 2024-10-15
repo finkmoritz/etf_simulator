@@ -64,6 +64,8 @@ def main(annual_etf_gross_returns_average, annual_etf_gross_returns_sigma, annua
     plots[1].set_title("Final capital")
     plots[1].set(xlabel = "Capital (after inflation)", ylabel="Number of simulations")
     
+    plt.savefig('output.png')
+
     plt.show()
 
 if __name__ == '__main__':
