@@ -13,7 +13,8 @@ def simulate(annual_etf_gross_returns_average, annual_etf_gross_returns_sigma, a
     
     for i in range(max_years):
         interest = random.gauss(annual_etf_gross_returns_average, annual_etf_gross_returns_sigma)
-        capital_absolute *= 1.0 + interest - annual_etf_ter
+        capital_absolute *= 1.0 + interest
+        capital_absolute *= 1.0 - annual_etf_ter
         
         annual_savings_rate *= 1.0 + annual_savings_rate_increase
         capital_absolute += annual_savings_rate
