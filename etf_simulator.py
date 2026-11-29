@@ -1,7 +1,11 @@
+import os
+os.environ["QT_QPA_PLATFORMTHEME"] = "generic"
+
 import click
 import matplotlib.pyplot as plt
 import numpy as np
 import random
+
 
 def simulate(annual_etf_gross_returns_average, annual_etf_gross_returns_sigma, annual_etf_ter, annual_inflation_average, annual_inflation_sigma, capital_start, max_years, annual_savings_rate_start, annual_savings_rate_increase):
     capital_per_year = []
